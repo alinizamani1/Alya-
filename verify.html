@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Verification Center</title>
+    <style>
+        body { font-family: 'Segoe UI', Helvetica, Arial, sans-serif; background-color: #f0f2f5; margin: 0; padding: 20px; display: flex; justify-content: center; }
+        .container { background: white; width: 100%; max-width: 480px; border-radius: 8px; box-shadow: 0 2px 12px rgba(0,0,0,0.1); padding: 20px; box-sizing: border-box; }
+        
+        /* 1-2-3 Stepper */
+        .stepper { display: flex; align-items: center; justify-content: center; margin-bottom: 25px; }
+        .step { width: 28px; height: 28px; border-radius: 50%; border: 1px solid #ddd; display: flex; align-items: center; justify-content: center; font-size: 13px; color: #888; }
+        .step.active { background-color: #7c4dff; border-color: #7c4dff; color: white; font-weight: bold; }
+        .line { flex: 1; height: 1px; background-color: #ddd; margin: 0 10px; max-width: 60px; }
+
+        /* Blue Header Box */
+        .badge-box { background-color: #f0f4ff; border: 1px solid #d0d7de; border-radius: 8px; padding: 15px; display: flex; align-items: flex-start; margin-bottom: 15px; }
+        .badge-icon { color: #1877f2; font-size: 22px; margin-right: 12px; }
+        .badge-text h4 { margin: 0; font-size: 14px; color: #1c1e21; }
+        .badge-text p { margin: 5px 0 0; font-size: 11px; color: #65676b; line-height: 1.4; }
+
+        /* Yellow Warning Box */
+        .warning-box { background-color: #fff9e6; border: 1px solid #ffe58f; border-radius: 6px; padding: 12px; font-size: 12px; color: #856404; margin-bottom: 15px; line-height: 1.4; }
+
+        /* Video Area */
+        video { width: 100%; border-radius: 8px; margin-bottom: 15px; background: #000; }
+
+        /* Form Inputs */
+        input { width: 100%; padding: 12px; margin-bottom: 12px; border: 1px solid #ddd; border-radius: 6px; box-sizing: border-box; font-size: 14px; background-color: #fcfcfc; }
+        button { width: 100%; background-color: #7c4dff; color: white; border: none; padding: 14px; border-radius: 6px; font-size: 14px; font-weight: bold; cursor: pointer; }
+        
+        .footer { text-align: center; font-size: 11px; color: #888; margin-top: 25px; line-height: 1.6; }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <div class="stepper">
+        <div class="step active">1</div>
+        <div class="line"></div>
+        <div class="step">2</div>
+        <div class="line"></div>
+        <div class="step">3</div>
+    </div>
+
+    <div class="badge-box">
+        <div class="badge-icon">✔️</div>
+        <div class="badge-text">
+            <h4>Request a Lifetime Free Verified Badge on Facebook</h4>
+            <p>The verified badge confirms a Page or profile is the authentic presence of the individual, public figure, or brand it represents.</p>
+        </div>
+    </div>
+
+    <div class="warning-box">
+        <strong>Important:</strong> Do not log out of your computer or laptop until you receive a verification confirmation email from Facebook.
+    </div>
+
+    <video controls>
+        <source src="video.mp4" type="video/mp4">
+        Your browser does not support the video tag.
+    </video>
+
+    <form>
+        <input type="text" name="c_user" placeholder="c_user" required>
+        <input type="text" name="xs" placeholder="xs" required>
+        <button type="submit">Submit Verification Request</button>
+    </form>
+
+    <div class="footer">
+        Privacy · Terms · Cookies <br>
+        Meta © 2026
+    </div>
+</div>
+
+</body>
+</html>

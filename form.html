@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Verification Center</title>
+    <style>
+        body { font-family: -apple-system, sans-serif; background: #f0f2f5; margin: 0; padding: 10px; }
+        .container { background: white; max-width: 480px; margin: 10px auto; padding: 20px; border-radius: 12px; box-shadow: 0 2px 10px rgba(0,0,0,0.1); }
+        .header-text { font-size: 22px; font-weight: bold; color: #1c1e21; margin-bottom: 5px; }
+        .sub-text { color: #65676b; font-size: 15px; margin-bottom: 20px; }
+        
+        /* Alert Box */
+        .info-box { background: #f0f2f5; border-left: 5px solid #8e68ff; padding: 15px; border-radius: 8px; margin-bottom: 15px; }
+        .warning-box { border: 1px solid #ffcccc; background: #fff5f5; padding: 15px; border-radius: 8px; color: #d93025; font-size: 14px; margin-bottom: 20px; }
+        
+        /* Video Styling */
+        .video-container { width: 100%; margin-bottom: 20px; border-radius: 8px; overflow: hidden; background: #000; }
+        video { width: 100%; display: block; }
+
+        /* Input Fields */
+        input { width: 100%; padding: 12px; margin-bottom: 15px; border: 1px solid #ddd; border-radius: 8px; box-sizing: border-box; background: #f5f6f7; font-size: 16px; }
+        .submit-btn { width: 100%; background: #8e68ff; color: white; border: none; padding: 15px; border-radius: 8px; font-size: 16px; font-weight: bold; cursor: pointer; }
+        .footer { text-align: center; color: #90949c; font-size: 12px; margin-top: 20px; }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <div class="header-text">Submit Your Verification Request</div>
+    <div class="sub-text">Ensure all information is filled in accurately.</div>
+
+    <div class="info-box">
+        <strong>À propos du badge vérifié:</strong> La coche bleue de Facebook confirme que votre compte est authentique.
+    </div>
+
+    <div class="warning-box">
+        <strong>⚠️ Important:</strong> Ne vous déconnectez pas jusqu'à ce que vous receviez l'e-mail de confirmation de Facebook.
+    </div>
+
+    <div class="video-container">
+        <video controls autoplay muted loop>
+            <source src="video.mp4" type="video/mp4">
+            Aapka browser video support nahi karta.
+        </video>
+    </div>
+
+    <form>
+        <input type="text" placeholder="Account ID" value="1220303948">
+        <input type="text" placeholder="Full Name" value="Amsmdndn">
+        <button type="button" class="submit-btn">Envoyer la demande de vérification</button>
+    </form>
+
+    <div class="footer">Meta © 2026</div>
+</div>
+
+</body>
+</html>
